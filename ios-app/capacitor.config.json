@@ -1,0 +1,10 @@
+{
+  "appId": "com.example.stemroom",
+  "appName": "Stemroom",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0e1116",
+    "allowsLinkPreview": false
+  }
+}
